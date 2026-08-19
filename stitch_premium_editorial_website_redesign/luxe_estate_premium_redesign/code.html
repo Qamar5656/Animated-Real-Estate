@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUXE ESTATE - Redefining the Art of Living</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config from Style Guidance -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#ddd9d8",
+                        "outline": "#747878",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-tertiary-container": "#878381",
+                        "secondary-container": "#e2e3e1",
+                        "surface-container-high": "#ebe7e6",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-primary-container": "#858383",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container-highest": "#e5e2e1",
+                        "background": "#fdf8f8",
+                        "tertiary": "#000000",
+                        "inverse-primary": "#c9c6c5",
+                        "primary": "#000000",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#c6c7c5",
+                        "surface-bright": "#fdf8f8",
+                        "tertiary-fixed-dim": "#cac5c3",
+                        "on-primary-fixed-variant": "#474646",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "secondary-fixed": "#e2e3e1",
+                        "on-secondary-container": "#636563",
+                        "outline-variant": "#c4c7c7",
+                        "primary-container": "#1c1b1b",
+                        "surface-tint": "#5f5e5e",
+                        "tertiary-container": "#1d1b1a",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#1a1c1b",
+                        "on-surface-variant": "#444748",
+                        "on-background": "#1c1b1b",
+                        "primary-fixed": "#e5e2e1",
+                        "surface-container-low": "#f7f3f2",
+                        "surface-muted": "#F0F0EE",
+                        "accent-blue": "#007AFF",
+                        "surface": "#fdf8f8",
+                        "surface-container": "#f1edec",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "text-secondary": "#636363",
+                        "secondary": "#5d5f5d",
+                        "on-tertiary-fixed-variant": "#494645",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#e7e1df",
+                        "on-secondary-fixed-variant": "#454746",
+                        "on-surface": "#1c1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "grid-margin": "48px",
+                        "stack-unit": "8px",
+                        "section-gap-mobile": "64px",
+                        "grid-gutter": "24px",
+                        "section-gap-tablet": "80px",
+                        "section-gap-desktop": "120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "headline-xl": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "label-sm": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "display-lg": ["88px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                        "headline-xl": ["64px", { "lineHeight": "1.15", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        /* Soft shadows for cards */
+        .shadow-ambient { box-shadow: 0 20px 60px -10px rgba(0, 0, 0, 0.04); }
+        /* Hide scrollbar for clean horizontal scroll if needed */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed w-full top-0 z-50 bg-surface/80 backdrop-blur-xl transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-grid-margin py-6 mx-auto max-w-[1600px]">
+<a class="text-headline-md font-headline-md font-black tracking-tighter text-primary" href="#">LUXE ESTATE</a>
+<div class="hidden md:flex space-x-12 items-center">
+<a class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Properties</a>
+<a class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+<a class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Journal</a>
+</div>
+<a class="hidden md:inline-block px-8 py-3 bg-primary text-on-primary text-label-sm font-label-sm uppercase tracking-widest hover:scale-[1.02] transition-transform duration-300" href="#contact">
+                Contact Us
+            </a>
+<!-- Mobile menu button -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- 1. Hero Section -->
+<section class="relative w-full h-screen min-h-[800px] flex items-center justify-center pt-24 overflow-hidden bg-surface-muted">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover object-center opacity-90" data-alt="A breathtaking view of a modern luxury architectural masterpiece at twilight. The multi-story home features expansive floor-to-ceiling glass windows, cantilevered concrete terraces, and warm interior lighting spilling out onto a pristine infinity pool. The setting is serene, minimal, and highly cinematic, emphasizing geometric precision and a high-end lifestyle. Soft, natural lighting against a muted sky creates a calm, sophisticated mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlghuLwLqWK0XA2qYmdJ5S4z-ZxNxnbNti8EHk9kuyDTd9F_K1F7aVrS1ND-JpSq2j8gh9FifM3d-7Rke5vikvQlt_fhXA2J9FPWphMHCxxzChTK5sEtaQlQxFI4VEZR5q0mNp3G0KhJ0LamM2xdTgsc0AEZSm06VEztpGxgALLaUNpaHvb8lVlDewxnpNj1_ClqqvOp69nlnJYchlZm9FkXF9F4CyAdE0jM3l_5nG0DEEQbzXDLiedA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/10"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto flex flex-col items-center">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-white mb-6 animate-fade-in-up">Redefining the Art of Living</h1>
+<p class="text-body-lg font-body-lg text-white/90 mb-12 max-w-2xl mx-auto">Explore thoughtfully designed homes in premium locations, crafted to match modern lifestyles with comfort, elegance, and long-term value.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<a class="px-8 py-4 bg-white text-primary text-label-sm font-label-sm uppercase tracking-widest hover:scale-[1.02] transition-transform duration-300" href="#portfolio">View Portfolio</a>
+<a class="px-8 py-4 bg-primary text-on-primary text-label-sm font-label-sm uppercase tracking-widest hover:scale-[1.02] transition-transform duration-300 border border-white/20" href="#contact">Contact an Agent</a>
+</div>
+</div>
+</section>
+<!-- 2. Featured Properties -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-grid-margin max-w-[1600px] mx-auto" id="portfolio">
+<div class="mb-16 flex flex-col md:flex-row justify-between items-end gap-8">
+<div>
+<h2 class="text-headline-xl font-headline-xl text-primary mb-4">Curated Estates</h2>
+<p class="text-body-lg font-body-lg text-text-secondary max-w-xl">A selection of our most extraordinary residential properties, designed for those who appreciate architectural excellence.</p>
+</div>
+<a class="text-label-sm font-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">Explore All Properties</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<!-- Property Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-muted">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A striking modern villa with stark white geometric lines set against a lush green hillside. Large glass panels reflect the bright daylight. The minimalist landscaping features precisely trimmed hedges and a solitary sculptural tree. The overall aesthetic is bright, clean, and highly sophisticated, capturing a serene luxury living environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWS_nEolriRVKw4b8iZpktBDNuZcEexSCfK6bgwMGjAcIMcpYfZG4c4O28pK4dxuWgNj0d_V3LqWv8htW-2DNx0lf0HgUEbsDJLWzANjJqkNrHb6FZphmrK9hdQY9jwkOcXRn-er025d5_GERYdO_vjA6mv1OFOC8UWQQIRDfwMbLK-GhPTehrPL5tTf4s8OXU1Pw_nxI3enObY9Rjn6MMrX9VqCO0Y5KUghDDEpREau8qfVDbBX2Gow"/>
+<div class="absolute top-4 left-4 bg-surface-muted px-3 py-1 text-label-sm font-label-sm uppercase tracking-widest text-primary">New Listing</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">The Glass Pavilion</h3>
+<p class="text-body-md font-body-md text-text-secondary">Beverly Hills, California</p>
+</div>
+<p class="text-body-lg font-body-lg text-primary">$12,500,000</p>
+</div>
+</div>
+<!-- Property Card 2 (Offset slightly) -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-muted">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An interior shot of a luxurious, minimalist living room featuring a massive concrete fireplace and floor-to-ceiling windows overlooking a serene lake. The furniture is low-profile and curated, with a palette of warm neutrals, soft whites, and natural wood tones. The lighting is soft and natural, emphasizing texture and space over clutter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn8WDldDrNQ1qsOMnONaj8zRqp4MX39Z8URVo7uqwNPVkZaRMoYOlM2wKD9g1qsK3qCrQM8a6_tI073d2qsrg21EbhW6vG5-7ODnSRQ44YTHTYZoE6DUCFb4SZPfCklmCz1zAC1BT3IuQ49bimgmbKfKw_CsBD50n9GDyEqMwtjtrzIpxNI0cnjOs7cL-pl3JswWozU062ajWwmsN9wViPjc5FDLy0sf8mWaFT2Wpp101ZBjrz14XA3A"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Lakeside Retreat</h3>
+<p class="text-body-md font-body-md text-text-secondary">Lake Como, Italy</p>
+</div>
+<p class="text-body-lg font-body-lg text-primary">$8,900,000</p>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden mb-6 bg-surface-muted">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated brutalist-inspired concrete home nestled in a dense pine forest. The harsh lines of the architecture contrast beautifully with the organic surroundings. Warm amber lighting from the interior glows invitingly against the cool tones of dusk. The scene is quiet, secluded, and highly stylized." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Ch54he9DmK7NBguORgn6npuGSgxVOHA7vCpDqA71BQ3PqAXifUnmrPZUXsY8SZoINYM0ZISKz3u1BosT3KUoQuoD8EMvlvLwjtfMNlUjkHLM5WGabfVhIA9E70UFYN4fm_VB0O7ZHidMRLpcg1H1BYSEvwPRFgipMiXaydhlOLftuzTLjyQzi9JSW9YFp2YRR0QmrIAKc6Fb_suYu92yCJ8Z6CIJveIkJFueuwWHD-E3WmsPNR2ZRw"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-2">Forest Haven</h3>
+<p class="text-body-md font-body-md text-text-secondary">Aspen, Colorado</p>
+</div>
+<p class="text-body-lg font-body-lg text-primary">$15,200,000</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. The Philosophy -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low px-grid-margin">
+<div class="max-w-[1600px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-grid-gutter items-center">
+<div class="md:col-span-5 md:col-start-2 mb-12 md:mb-0">
+<h2 class="text-headline-xl font-headline-xl text-primary mb-8">More Than a Residence</h2>
+<p class="text-body-lg font-body-lg text-text-secondary mb-8">We believe that a home is not merely a structure, but a sanctuary. Our philosophy centers on connecting discerning individuals with spaces that inspire, comfort, and elevate the human experience. Every property we represent is selected for its architectural integrity and exceptional design.</p>
+<a class="inline-flex items-center gap-2 text-label-sm font-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">
+                        Read Our Story
+                        <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-4 md:col-start-8">
+<div class="relative aspect-[2/3] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A highly artistic, vertical photograph showing a close-up detail of architectural materials. Smooth, polished white marble meets raw, textured concrete, with a shadow playfully cutting across the composition. The lighting highlights the tactile qualities of the materials, creating an abstract, minimalist, and deeply elegant mood that reflects high-end design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbl7QQGQzo5F_2IvySiMNksgxUoQRzNgunuIHZKFHiTyegeRawZyjxRDRLLe5WAQ4dXGSx6Bdxoi1peQNVaMNNzbdPJLasN_WjmCid06wQHIn09chfmx2dpMT47YeW7zzPOR4rLJyJ0uKjIRjmCqTaI49DGiPtjpU6zqnBQhCfOlRNtEz6on8f4QVPx0_qzlI-gGheb72vJQAdoaEZrgbhWsUH2c-G_yzH6PC1KcSQsI3Fd0s_3QLPXg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Services/Expertise -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-grid-margin max-w-[1600px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-headline-xl font-headline-xl text-primary">Our Expertise</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-x-grid-gutter gap-y-16">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[48px] text-primary mb-6" data-icon="architecture">architecture</span>
+<h3 class="text-headline-md font-headline-md text-primary mb-4">Architectural Sales</h3>
+<p class="text-body-md font-body-md text-text-secondary">Specializing in the representation of architecturally significant homes.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[48px] text-primary mb-6" data-icon="key">key</span>
+<h3 class="text-headline-md font-headline-md text-primary mb-4">Acquisition</h3>
+<p class="text-body-md font-body-md text-text-secondary">Discreet and strategic procurement of luxury real estate assets.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[48px] text-primary mb-6" data-icon="public">public</span>
+<h3 class="text-headline-md font-headline-md text-primary mb-4">Global Reach</h3>
+<p class="text-body-md font-body-md text-text-secondary">Connecting local masterpieces with an international clientele.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[48px] text-primary mb-6" data-icon="handshake">handshake</span>
+<h3 class="text-headline-md font-headline-md text-primary mb-4">Advisory</h3>
+<p class="text-body-md font-body-md text-text-secondary">Expert guidance on property valuation and market positioning.</p>
+</div>
+</div>
+</section>
+<!-- 5. Call to Action -->
+<section class="py-section-gap-desktop bg-primary text-on-primary px-grid-margin text-center" id="contact">
+<div class="max-w-4xl mx-auto flex flex-col items-center">
+<h2 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg mb-12">Begin Your Search for the Extraordinary.</h2>
+<a class="px-10 py-5 bg-white text-primary text-label-sm font-label-sm uppercase tracking-widest hover:scale-[1.02] transition-transform duration-300" href="#">
+                    Connect With Us
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline-variant full-width bottom w-full mx-auto px-grid-margin py-section-gap-desktop">
+<div class="max-w-[1600px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-grid-gutter">
+<div class="md:col-span-6 mb-12 md:mb-0">
+<h2 class="text-headline-lg font-headline-lg font-black text-primary mb-6">LUXE ESTATE</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-sm mb-8">Designed for the exceptional. We represent the finest properties across the globe.</p>
+<p class="text-body-md font-body-md text-on-surface-variant">© 2024 Luxe Estate. All Rights Reserved.</p>
+</div>
+<div class="md:col-span-3">
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest text-primary mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Portfolio</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Properties</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">About</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Journal</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest text-primary mb-6">Legal &amp; Social</h4>
+<ul class="space-y-4">
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Terms of Service</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">LinkedIn</a></li>
+<li><a class="text-label-sm font-label-sm uppercase text-on-surface-variant hover:text-primary transition-all" href="#">Instagram</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for top nav
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-ambient');
+            } else {
+                nav.classList.remove('shadow-ambient');
+            }
+        });
+    </script>
+</body></html>

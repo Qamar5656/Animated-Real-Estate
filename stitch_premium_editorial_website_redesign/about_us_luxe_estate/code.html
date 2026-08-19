@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About - LUXE ESTATE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#c9c6c5",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary": "#000000",
+                        "tertiary-fixed": "#e7e1df",
+                        "tertiary-fixed-dim": "#cac5c3",
+                        "surface-container-high": "#ebe7e6",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary": "#ffffff",
+                        "background": "#fdf8f8",
+                        "on-secondary-container": "#636563",
+                        "on-secondary-fixed": "#1a1c1b",
+                        "surface-muted": "#F0F0EE",
+                        "on-secondary-fixed-variant": "#454746",
+                        "surface-variant": "#e5e2e1",
+                        "surface-bright": "#fdf8f8",
+                        "tertiary-container": "#1d1b1a",
+                        "on-surface-variant": "#444748",
+                        "outline-variant": "#c4c7c7",
+                        "secondary-fixed-dim": "#c6c7c5",
+                        "on-primary-fixed": "#1c1b1b",
+                        "primary-container": "#1c1b1b",
+                        "on-primary-container": "#858383",
+                        "secondary-fixed": "#e2e3e1",
+                        "accent-blue": "#007AFF",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-container": "#878381",
+                        "inverse-surface": "#313030",
+                        "text-secondary": "#636363",
+                        "on-tertiary-fixed-variant": "#494645",
+                        "surface-dim": "#ddd9d8",
+                        "surface-container-low": "#f7f3f2",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "outline": "#747878",
+                        "surface-container": "#f1edec",
+                        "surface": "#fdf8f8",
+                        "secondary": "#5d5f5d",
+                        "tertiary": "#000000",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "primary-fixed": "#e5e2e1",
+                        "secondary-container": "#e2e3e1",
+                        "on-background": "#1c1b1b",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1c1b1b",
+                        "surface-tint": "#5f5e5e",
+                        "inverse-on-surface": "#f4f0ef",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap-desktop": "120px",
+                        "section-gap-mobile": "64px",
+                        "section-gap-tablet": "80px",
+                        "grid-gutter": "24px",
+                        "grid-margin": "48px",
+                        "stack-unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "body-md": ["Manrope"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-xl": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["88px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["64px", { "lineHeight": "1.15", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-primary/80 transition-all duration-500 ease-in-out bg-transparent flat no shadows hidden md:flex">
+<div class="flex justify-between items-center w-full px-grid-margin py-stack-unit max-w-full">
+<div class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-on-primary">
+                LUXE ESTATE
+            </div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary dark:text-on-primary-container pb-1 hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Properties</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary dark:text-on-primary-container pb-1 hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-primary dark:text-on-primary border-b border-primary dark:border-on-primary pb-1 hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">About</a>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary dark:text-on-primary-container pb-1 hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="font-label-sm text-label-sm uppercase tracking-widest bg-primary text-on-primary px-8 py-3 hover:scale-[1.02] transition-transform duration-300">
+                Contact Us
+            </button>
+</div>
+</nav>
+<!-- Mobile TopAppBar (Simplified for demonstration) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl flex md:hidden justify-between items-center px-6 py-4">
+<div class="font-display-lg text-headline-md tracking-tighter text-primary">LUXE</div>
+<button><span class="material-symbols-outlined">menu</span></button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-[90vh] flex flex-col justify-end pb-section-gap-mobile md:pb-section-gap-desktop relative overflow-hidden">
+<div class="absolute inset-0 w-full h-full -z-10">
+<img class="w-full h-full object-cover scale-105 transform origin-center animate-[subtleZoom_20s_ease-in-out_infinite_alternate]" data-alt="A breathtaking, cinematic wide shot of a stunning modern architectural masterpiece at twilight. The luxury villa features expansive floor-to-ceiling glass walls, warm interior lighting glowing against the cool blue evening sky, and a pristine infinity pool reflecting the structure. The composition is highly editorial, minimalist, and serene, emphasizing space, light, and high-end design in a light-mode friendly color palette of deep architectural blacks, crisp whites, and subtle ambient glows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnkDcc4DtxWhlerBbtF_LjWdUU2O5LX22t1NUIkP2xdS2ViFZOLUUp3N7CUhgkxTiZ6hPrAmVG9SiQH05ieZAyPihbEhjHGYqCF7ghpc5rWFJGCB6RTT6qBPwqT8X6DPFgtlAVBHcre3lm4oWAYQtCiq5txy0aJurgOwTy9Z3EVxED4Z-OkDyVuDtTjenCicDxFicpURHUWp9tVRQpR9MHYRfTYyGaQNCMBML8SNeG0bF5NTQLJZQwFA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="px-6 md:px-grid-margin w-full grid grid-cols-1 md:grid-cols-12 gap-grid-gutter pt-32">
+<div class="md:col-span-8 md:col-start-2 flex flex-col gap-8">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary max-w-4xl">
+                        Connecting discerning individuals with spaces that inspire.
+                    </h1>
+</div>
+</div>
+</section>
+<!-- Our Vision Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-6 md:px-grid-margin bg-surface-muted">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter items-center">
+<div class="md:col-span-4 md:col-start-2 order-2 md:order-1">
+<div class="flex flex-col gap-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary bg-surface-container px-3 py-1 inline-block w-max">Our Vision</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">A philosophy of curated living.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                            We believe that a home is more than a structure; it is the ultimate expression of self. Our approach transcends traditional real estate, focusing on the careful curation of environments that elevate daily life. We seek out properties with exceptional architectural pedigree, uncompromising quality, and an innate sense of harmony with their surroundings.
+                        </p>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 order-1 md:order-2 h-[60vh] md:h-[80vh] relative group overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 ease-out" data-alt="A meticulously designed, minimalist interior detail shot. A shaft of soft, natural sunlight illuminates a sculptural white marble staircase ascending next to a textured concrete wall. A solitary, elegant black vase rests on the landing. The image evokes a sense of calm, exclusivity, and precision, using a high-contrast editorial aesthetic typical of luxury architectural photography. The colors are muted, relying on the interplay of light and shadow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtlzxTp2mS4BAUISHq-z5rhNDhpH2PXCgsqd3-6A_UDLnopJvklByIwu1hFIz0fVs5R_457BYAjcYzvfRMEp1SWQSWcea8S9GsRrczH297mUgFkBNVQg_0gdZq5JJ-r125Y8koMfb1WGG6GRQu0TpFAhMqvXtMWiLyaGJleV-od0RtERUQEgGq9flhrJIXUM2pTDuEQXrejtQCsse_fZGct4YuPL0CRiCP9poAnse1GLgOtyPNZHOT9g"/>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-6 md:px-grid-margin">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter mb-20">
+<div class="md:col-span-8 md:col-start-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary mb-4 block">Leadership</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">The minds behind the curation.</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter md:px-grid-margin">
+<!-- Team Member 1 -->
+<div class="flex flex-col gap-6 group">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out" data-alt="A highly professional, editorial-style portrait of a sophisticated woman in her 40s. She is wearing a tailored, minimalist black blazer over a crisp white shirt. The background is a soft, out-of-focus modern interior with bright natural light, creating a clean, high-end light-mode aesthetic. She looks directly at the camera with a confident, serene expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC69-yyiaAvHcrsmDkIqGP_QpunHXB7sYpTOPIaEcIffOgTojIGl0uBKS3Kbfri8dyAvFhMWdJ5aBhOAgz7xwU40uZ2cavfgJR4S_PeVck2YT3RcFmBbytH1JdyASjdp2TaaEbV3EcMnkHAkInWjg-ULjXy_F2vKcsBnd6cQgqgcJv3lPr-1aGz2EFHDf3m3OsEfUD8PiFF06h_aMJp1wzh3rV2If9l1D5Pw1oqqQz0Qam4XAPhz-j70w"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Eleanor Vance</h3>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary">Founder &amp; Principal</p>
+</div>
+</div>
+<!-- Team Member 2 -->
+<div class="flex flex-col gap-6 group md:mt-24">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out" data-alt="A highly professional, editorial-style portrait of a distinguished man in his 50s. He is dressed in a sharply tailored charcoal suit, exuding quiet confidence. The lighting is soft and natural, casting subtle shadows that highlight his features against a clean, minimalist off-white architectural background. The overall mood is sophisticated and established." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1ErEEfhiaIgCvYcb4W93F-rSQdxL-cZ_QonvSzXTVpeIEhnezBdl_lcmXxeknJYAD_2aOFup2rFBz0LrIf-hMzXSnoDekPbQClTM1_4VhR9Il9VxTGKFXzbVUd4e6zepUbvSsWmdV034IUMRlFNGsQwIgEcEJWtxIxSPT2MB73tm1F7RB88nKLBrarGICKXMSgwWIwFF9HXhwJJVHc0Z8I_jVG29atIXxfrQHMXQvv-mLIJAp8xa4SQ"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Julian Thorne</h3>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary">Director of Architecture</p>
+</div>
+</div>
+<!-- Team Member 3 -->
+<div class="flex flex-col gap-6 group">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out" data-alt="A highly professional, editorial-style portrait of a younger, stylish woman in her early 30s. She is wearing a modern, sculptural white blouse. The setting is bright and airy, with a hint of lush greenery out of focus in the background, adhering to a fresh, light-mode luxury aesthetic. Her expression is approachable yet highly professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4D9oAmHKNpgZXOMAv0Hr8ysrvtJrDZdVunagADXsplwe4D6eKBNCIKXq2eAnn361ipYCswrr5SV5by_r6bCLkCqW0qr9Kxv4JiYShDvERSZkPJLF7e6nBgszXw8QmzwzA09wLgdrOxKKOqTArFMUc_OL0hx0P2mTJZSfGNVMwPiRnCP-lgSyXtlNwhdgQKPrAej0qtcFDcUSjsmoIjVfWOSJNAme0YY4q761LfuL4GTiEFbdPyDTaMQ"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Clara Lin</h3>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-text-secondary">Head of Curation</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-primary-container w-full bg-surface-container-low dark:bg-surface-dim flat no shadows opacity-100 hover:opacity-80 transition-opacity grid grid-cols-1 md:grid-cols-12 gap-grid-gutter px-grid-margin py-section-gap-desktop w-full border-t border-outline-variant/30">
+<div class="md:col-span-4 flex flex-col justify-between h-full">
+<div class="font-display-lg text-headline-lg text-primary dark:text-on-primary mb-8">
+                LUXE ESTATE
+            </div>
+<p class="font-body-md text-body-md text-text-secondary">
+                © 2024 LUXE ESTATE. ALL RIGHTS RESERVED.
+            </p>
+</div>
+<div class="md:col-span-8 flex flex-wrap gap-8 md:justify-end items-start pt-4">
+<a class="font-body-md text-body-md text-text-secondary dark:text-on-primary-container hover:text-primary dark:hover:text-on-primary underline underline-offset-4 transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-text-secondary dark:text-on-primary-container hover:text-primary dark:hover:text-on-primary underline underline-offset-4 transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-text-secondary dark:text-on-primary-container hover:text-primary dark:hover:text-on-primary underline underline-offset-4 transition-colors" href="#">Cookie Policy</a>
+<a class="font-body-md text-body-md text-text-secondary dark:text-on-primary-container hover:text-primary dark:hover:text-on-primary underline underline-offset-4 transition-colors" href="#">Accessibility</a>
+</div>
+</footer>
+<style>
+        @keyframes subtleZoom {
+            0% { transform: scale(1.05); }
+            100% { transform: scale(1.1); }
+        }
+    </style>
+</body></html>
